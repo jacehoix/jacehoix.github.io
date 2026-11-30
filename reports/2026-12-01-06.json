@@ -1,0 +1,416 @@
+{
+ "slot": "2026-12-01T06:00+08:00",
+ "window": "2026-11-30 06:00–2026-12-01 06:00 HKT",
+ "headline": "【第7天】★ Sky 官方确认 Galaxy 牵头的集团已完成约 32.3 亿枚 SKY、约 1.03 亿美元交割，代币锁定至 2027 年 8 月 31 日；约 6940 万美元已偿还 stUSDS 中 Calteram 的借款，Rune 称仍余约 555 万美元债务待还。",
+ "summary": [
+  "这期最大的事：★ Sky 对 stUSDS 提取受阻一事给出了可核对的交割结果。Sky Frontier Foundation 先在 11 月 30 日 22:28 HKT 宣布，Galaxy Digital 牵头的投资人集团已签约收购约 32 亿枚 SKY、对价约 1.03 亿美元，用于偿还联合创始人 Rune Christensen 在 stUSDS 中的大部分仓位，结算自 11 月 30 日起。12 月 1 日 04:55 HKT，Sky 官方更新称截至美东时间 15:05 交割已完成：约 32.3 亿枚 SKY 已转给 Galaxy，并锁定至 2027 年 8 月 31 日；约 6940 万美元偿还了 stUSDS 池中 Calteram 的借款，约 3360 万美元还清了 Sky Frontier Foundation 向 Calteram 发放的担保贷款。Rune 本人随后发文称，已偿还约 6900 万美元债务、释放约 6900 万 stUSDS 提取额度，仍计划尽快偿还剩余约 555 万美元；他写道自己卖掉了绝大部分代币，将减少日常参与，但仍留在 Sky Frontier Foundation 董事会，并称用杠杆为这类投资融资是“巨大的错误”。吴说转述基金会口径为约占流通量 14%；EmberCN 称售价约 0.0319 美元、当时市价约 0.0487 美元，Rune 持有的约 35.78 亿枚中卖掉约 90%，锁仓至 8 月底后再分 6 个月解锁。The Defiant 下午测得 stUSDS 池仍约有 2550 万美元可提取，说明偿还改善了流动性，但并不等于排队已全部消失。对 SKY 和 stUSDS 而言，这是所有权再集中、创始人减持与储蓄产品偿付能力同时落地的一次结构变化，解锁期结束后的抛压仍在。",
+  "【第3天】World Liberty 的 USD1 在 Dolomite 上的流动性没有随还款恢复。The Defiant 先报道，约 1.05 亿美元规模的 USD1 池在周一仅剩约 386 枚可提取，即使最大借款和 World Liberty 的债务都用新的 USD1 还清，仍可能比前两大贷款人的提款需求少约 1500 万美元；晚些时候又称 World Liberty 偿还了近 1400 万枚 USD1，但提款在约 24 秒内抽走了大致相当的数额，周一下午贷款人供给约 8710 万枚，可提取量不到 0.05 枚。本期未见 @worldlibertyfi 官方账号就这笔还款或流动性发表说明。The Block 还转述 TD Cowen 的观点，称民主党可能在 WLFI 周末大跌后调查这个与特朗普家族相关的项目，这只是投行预判，不是已经立案。",
+  "币安官方宣布，12 月 1 日香港时间 09:00 向符合条件的用户开放 1000 余只港股及 ETF 交易，可用 USDC 计价、不必开立香港银行或券商账户，符合条件的持仓股息以 USDC 发放；同日 13:00 上线港股 bStocks（代币化证券），并可与已有的美股及 bStocks 并行。吴说补充称部分合资格资产可做兑换，开通范围因司法辖区而异。这是通道扩张，不是新的托管或储备审计。",
+  "AI 实验室同期放出两条政策立场。Anthropic 首席执行官 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项立法原则，其中包括给递归自我改进设置速度上限，以确保人类仍在开发循环里；他写明，公司已把下一个模型的预训练至少推迟六周，以改进安全和对齐。CoinDesk 和 The Rundown 转述这篇长文时称，原计划的 11 月训练被推到 1 月，并补充了人员调配和内部安全补丁等细节，这些数字未见官方账号逐条复核。OpenAI 官方和 Sam Altman 则在 ChatGPT 上线四周年前后提出，需要对超级智能相对人类的能力差距设限，且限额可随安全措施的把握和人类能力提高而调整；Altman 写道，远超人类理解的系统也可能超出控制。OpenAI 官网帖称将提出两项原则，但帖文本身未完整展开，The Rundown 将其概括为行业性上限，并以困惑度作为能力尺度，这一读法仍有待对照原文。"
+ ],
+ "sections": [
+  {
+   "id": "crypto",
+   "title": "加密",
+   "items": [
+    {
+     "title": "币安宣布 12 月 1 日开放 1000 余只港股及 ETF，同日 13:00 上线港股 bStocks",
+     "body": "币安官方在 11 月 30 日 17:07 HKT 和 18:25 HKT 连续宣布：符合条件的用户可在 12 月 1 日香港时间 09:00 交易 1000 余只香港上市股票和 ETF，以 USDC 结算，无需香港银行或券商账户，符合条件的持仓股息以 USDC 发放；同日 13:00 推出港股 bStocks，与已有的美股、美股 bStocks 和 ETF 并列。吴说区块链的转述与官方一致，并写明部分合资格资产可兑换，开通范围因司法辖区而异。这是产品上线通知，没有给出首批标的名单、规模或储备/托管安排的新审计。同一窗口，币安还上架了 TTWOB/USDT 的 bStocks 交易对，属于既有代币化股票通道的扩容。",
+     "impact": "medium",
+     "value_note": "港股现货和代币化通道同时打开，会扩大币安在亚洲交易时段的非加密资产入口，但不等于已经产生可观的手续费或托管规模。实际影响取决于各地区是否真能开通，以及 bStocks 的兑付和托管条款。",
+     "tickers": [
+      "BNB"
+     ],
+     "sources": [
+      {
+       "label": "@binance：12 月 1 日 09:00 开放 1000 余只港股及 ETF，13:00 上线港股 bStocks，可用 USDC",
+       "url": "https://x.com/binance/status/2127328630040588498"
+      },
+      {
+       "label": "@binance：港股及港股 bStocks 与已有美股通道一并在 12 月 1 日开盘",
+       "url": "https://x.com/binance/status/2127348185970475044"
+      },
+      {
+       "label": "@WuBlockchain：转述官方，合资格资产可兑换，开通范围因司法辖区而异",
+       "url": "https://x.com/WuBlockchain/status/2127352263371092176"
+      }
+     ],
+     "metrics": "币安两条官方帖分别约 498 赞/76 转、695 赞/105 转；吴说约 41 赞/7 转",
+     "is_update": false
+    },
+    {
+     "title": "【第12天】美国现货比特币 ETF 11 月净流出约 57.8 亿美元，创上市以来单月纪录；lookonchain 称 11 月 30 日单日再流出约 4.50 亿美元",
+     "body": "律动 BlockBeats 援引 Farside 数据称，截至美东时间 11 月 27 日收盘，美国比特币现货 ETF 11 月净流出 57.8 亿美元，超过今年 6 月的 45.1 亿美元，是 2024 年 1 月上市以来最大单月净流出；同期比特币价格约跌 23%。PANews 也写 11 月现货 ETF 净流出超过 57 亿美元、创上市以来单月纪录。吴说则再次给出 11 月 23 日至 27 日（美东）单周净流出 16.43 亿美元、连续第五周净流出，这一周数据上一期已经报过，不是新的周报。新进展是单月纪录的口径被多家媒体采用，以及 lookonchain 在 11 月 30 日 21:27 HKT 更新的当日数字：比特币 ETF 单日净流出 7558 枚（约 4.5022 亿美元），7 日净流出 2.8906 万枚（约 17.2 亿美元）；以太坊 ETF 单日净流出 3.7094 万枚（约 6149 万美元），7 日约 2.7822 亿美元。lookonchain 另称贝莱德再流出 5477 枚比特币（约 3.25 亿美元）和 3.4376 万枚以太坊（约 5686 万美元）。这些是资金流统计，不是发行人自己的披露。",
+     "impact": "medium",
+     "value_note": "单月创纪录的流出，说明现货比特币 ETF 作为核心买盘在 11 月是净供给，而不是新的需求来源。这会继续压制短期价格，但不自动改写长期持仓结构；要看 12 月是否还能维持这样的流出节奏。",
+     "tickers": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      {
+       "label": "@BlockBeatsAsia：援引 Farside，11 月美比特币现货 ETF 净流出 57.8 亿美元，创上市以来单月纪录",
+       "url": "https://x.com/BlockBeatsAsia/status/2127251709001113643"
+      },
+      {
+       "label": "@PANewsCN：11 月现货 ETF 净流出超 57 亿美元，创上市以来单月纪录",
+       "url": "https://x.com/PANewsCN/status/2127387359159427481"
+      },
+      {
+       "label": "@lookonchain：11 月 30 日比特币 ETF 单日约 -4.50 亿美元，以太坊 ETF 约 -6149 万美元",
+       "url": "https://x.com/lookonchain/status/2127394094213378371"
+      },
+      {
+       "label": "@lookonchain：称贝莱德再流出 5477 枚比特币（约 3.25 亿美元）和 3.4376 万枚以太坊",
+       "url": "https://x.com/lookonchain/status/2127383044772491773"
+      }
+     ],
+     "metrics": "律动约 15 赞/1 转；PANews 约 10 赞/1 转；lookonchain 两条分别约 113 赞/12 转、398 赞/28 转",
+     "is_update": true
+    },
+    {
+     "title": "【第2天】Tether 官方仍未回应 FT 披露的未公开持股报道；同窗宣布 USDT 上线 Zero Blockchain",
+     "body": "上一期《金融时报》称俄罗斯投资人 Vitaly Bezrodnykh 持有 Tether 此前未披露的、价值数十亿美元的股份，持股比例未知。本期窗口内检索 @tether 的原帖，未见对这一报道的说明、否认或澄清。官方在 11 月 30 日 22:20 HKT 宣布，USDT 从第一天起上线 Zero Blockchain，称该链标称可扩展到每秒 200 万笔交易，并点名 @LayerZero_Core。这是一条新链集成，不是储备、鉴证或股权结构的新披露，也不能当作对 FT 报道的回应。",
+     "impact": "medium",
+     "value_note": "所有权透明度的问题还在：官方选择在同一窗口推广新的结算通道，却没有补上股东结构的说明。USDT 的储备是否足额，本期没有新的审计；市场仍只能把未披露大股东一事记在治理和合规风险里。",
+     "tickers": [
+      "USDT"
+     ],
+     "sources": [
+      {
+       "label": "@tether：宣布 USDT 从第一天起上线 Zero Blockchain，称标称 200 万 TPS，并点名 LayerZero",
+       "url": "https://x.com/tether/status/2127407324763439534"
+      },
+      {
+       "label": "@tether：同一公告的简短版本",
+       "url": "https://x.com/tether/status/2127410740067741993"
+      }
+     ],
+     "metrics": "官方长帖约 323 赞/48 转",
+     "is_update": true
+    },
+    {
+     "title": "Strategy 在 11 月 23–29 日再买 1195 枚比特币约 7150 万美元，并回购约 2.271 亿美元 STRC；BitMine 一周增持 7640 枚 ETH，持仓约 609.32 万枚、约占总量 4.98%",
+     "body": "吴说区块链转述，Strategy 在 11 月 23 日至 29 日以均价约 5.9842 万美元买入 1195 枚比特币，耗资约 7150 万美元，累计持仓 85.25 万枚，总成本约 643.0 亿美元、均价约 7.5424 万美元；同期还回购了 232 万股 STRC，耗资约 2.271 亿美元，并称通过出售 MSTR 股票筹资约 2280 万美元继续买币。同一窗口，BitMine 称过去一周买入 7640 枚 ETH，总持仓 6,093,204 枚，约占以太坊总量的 4.98%；其中 5,227,037 枚已质押。EmberCN 按约 3322 美元的买入成本计算，账面浮亏约 102.2 亿美元，约 -50.5%，并称再买约 2 万枚即可达到其 5% 的持仓目标。这些数字来自公司声明和媒体转述，不是链上逐笔对账。",
+     "impact": "medium",
+     "value_note": "在 ETF 持续净流出的窗口里，Strategy 仍在用股权融资买币，同时回购优先股，说明它的资本结构压力和增持政策是并行的。BitMine 已接近自己设定的 5% 目标，但成本远高于现价，财库公司的股票折价会继续放大。",
+     "tickers": [
+      "BTC",
+      "ETH",
+      "MSTR"
+     ],
+     "sources": [
+      {
+       "label": "@WuBlockchain：Strategy 再买 1195 枚比特币约 7150 万美元，并回购约 2.271 亿美元 STRC",
+       "url": "https://x.com/WuBlockchain/status/2127388507446612277"
+      },
+      {
+       "label": "@WuBlockchain：BitMine 一周增持 7640 枚 ETH，总持仓约 609.32 万枚、约占 4.98%",
+       "url": "https://x.com/WuBlockchain/status/2127396188773388654"
+      },
+      {
+       "label": "@EmberCN：称 BitMine 成本均价约 3322 美元，浮亏约 102.2 亿美元",
+       "url": "https://x.com/EmberCN/status/2127403396156338535"
+      }
+     ],
+     "metrics": "吴说两条分别约 49 赞/3 转、41 赞/3 转；EmberCN 约 33 赞/3 转",
+     "is_update": false
+    },
+    {
+     "title": "The Defiant：巴西 Mercado Bitcoin 在黑客事件后恢复订单簿交易，加密充提仍暂停",
+     "body": "The Defiant 报道，Mercado Bitcoin 已恢复订单簿交易，但加密货币充值和提现仍然暂停；客户可以把支持的加密资产卖成雷亚尔，再通过 Pix 提现到本人名下账户。这是区域交易所的灾后部分复工，报道没有给出被盗或受影响资金的新数字，也未见本期观察名单上的官方账号发帖。充提未开，说明用户资产仍不能按常规进出。",
+     "impact": "medium",
+     "value_note": "订单簿恢复只解决了法币侧的退出路径，并不能证明冷热钱包和充值地址已经清理完毕。在官方完整复工和资金核验出来之前，应把它看成运营限制尚未解除。",
+     "tickers": [
+      "BTC"
+     ],
+     "sources": [
+      {
+       "label": "@DefiantNews：Mercado Bitcoin 恢复订单簿，充提仍暂停，可卖出后经 Pix 提现雷亚尔",
+       "url": "https://x.com/DefiantNews/status/2127489342050587010"
+      }
+     ],
+     "metrics": "The Defiant 约 2 赞",
+     "is_update": false
+    }
+   ]
+  },
+  {
+   "id": "defi",
+   "title": "DeFi",
+   "items": [
+    {
+     "title": "【第7天】★ Sky 官方确认 Galaxy 牵头收购约 32.3 亿枚 SKY 已交割并锁定至 2027 年 8 月 31 日；约 6940 万美元偿还 stUSDS 中 Calteram 借款，Rune 称仍余约 555 万美元待还",
+     "body": "这是 stUSDS 提取受阻话题的首次可核对落地。Sky Frontier Foundation 在 11 月 30 日 22:28 HKT 宣布，Galaxy Digital 牵头的投资人集团已签约收购约 32 亿枚 SKY，对价约 1.03 亿美元，部分用于偿还 Rune Christensen 在 stUSDS 中的大部分仓位，结算自当天开始。12 月 1 日 04:55 HKT，@SkyEcosystem 更新称截至美东时间 15:05，链上各批次已全部完成：约 32.3 亿枚 SKY 已转给 Galaxy，锁定至 2027 年 8 月 31 日；约 6940 万美元偿还了 stUSDS 池中 Calteram 的借款，以增加提取流动性；约 3360 万美元已全额偿还 Sky Frontier Foundation 向 Calteram 发放的担保贷款。Rune 在 04:25 HKT 发文称，自己已偿还约 6900 万美元债务，释放约 6900 万 stUSDS 提取额度，并计划尽快偿还剩余约 555 万美元；他还写道，在经历“大概一生中最糟的一周”后卖掉了绝大部分代币，将减少日常参与，但仍留在基金会董事会，并称用杠杆为这类投资融资是巨大的错误。吴说转述基金会口径为约占供应量 14%；EmberCN 称成交价约 0.0319 美元，当时市价约 0.0487 美元，Rune 原持有约 35.78 亿枚、卖掉约 90%，锁仓至 8 月底后再分 6 个月解锁。The Defiant 在交割后报道，stUSDS 提取已经恢复，周一下午可提取额约 2550 万美元，并称与 Rune 相关的四笔还款合计约 6940 万枚 USDS。官方和 Rune 说的是偿还与额度释放，The Defiant 给出的是当时池内可见余额，两者不应混成同一数字。",
+     "impact": "high",
+     "value_note": "stUSDS 的即时偿付风险下降，但产品设计上仍暴露出单一大借款人可以卡住储蓄池的问题。Galaxy 锁仓拿到大约一成四的 SKY，改变的是治理和未来解锁后的供给；Rune 大幅减持并退居董事会，意味着协议日常决策将更少绑定创始人个人仓位，也把折价大宗交易的抛压留到了 2027 年下半年。",
+     "tickers": [
+      "SKY",
+      "USDS"
+     ],
+     "sources": [
+      {
+       "label": "★ @SkyEcosystem：宣布 Galaxy 牵头的集团签约收购约 32 亿枚 SKY、约 1.03 亿美元，用于偿还 Rune 在 stUSDS 的大部分仓位",
+       "url": "https://x.com/SkyEcosystem/status/2127409556276044073"
+      },
+      {
+       "label": "★ @SkyEcosystem：交割完成，约 32.3 亿枚已锁定至 2027-08-31；约 6940 万美元偿还 Calteram 的 stUSDS 借款，约 3360 万美元还清基金会贷款",
+       "url": "https://x.com/SkyEcosystem/status/2127506779772727365"
+      },
+      {
+       "label": "@RuneKek：称已偿还约 6900 万美元、释放约 6900 万提取额度，仍余约 555 万美元待还，将减少日常参与但留任基金会董事",
+       "url": "https://x.com/RuneKek/status/2127499160215765426"
+      },
+      {
+       "label": "@WuBlockchain：转述基金会，约 14% 供应量、约 1.03 亿美元，其中约 6900 万用于 stUSDS 流动性",
+       "url": "https://x.com/WuBlockchain/status/2127414334146097238"
+      },
+      {
+       "label": "@EmberCN：称售价约 0.0319 美元、市价约 0.0487 美元，卖掉 Rune 持仓约 90%，锁仓至 8 月底后再分 6 个月解锁",
+       "url": "https://x.com/EmberCN/status/2127421534524588383"
+      },
+      {
+       "label": "@DefiantNews：stUSDS 提取已恢复，周一下午约有 2550 万美元可提取，四笔相关还款合计约 6940 万枚 USDS",
+       "url": "https://x.com/DefiantNews/status/2127504440731275609"
+      }
+     ],
+     "metrics": "官方宣布约 262 赞/44 转，交割更新约 34 赞/2 转；Rune 约 201 赞/6 转；吴说约 51 赞/5 转",
+     "is_update": true
+    },
+    {
+     "title": "【第6天】★ YieldFields 宣布 12 月 2 日 14:00 UTC 开场；称 Uniswap V4 hook 已获白名单，农民合作社种子资金 55 万美元、首日 30 万美元",
+     "body": "YieldFields 官方在 12 月 1 日 05:17 HKT 宣布，场地将于周三 12 月 2 日 14:00 UTC（09:00 ET）开放。官方称 Uniswap 已把其 V4 hook 列入白名单，因此按原计划推进；农民合作社（Farmers Co-op）种子资金为 55 万美元，其中 30 万美元放在首日。这是对此前“推迟到下周、等待 hook 白名单、额外增加首日合作社资金”的兑现，开场时间已经落地，但成交、锁仓和真实需求要等上线后才能核对。",
+     "impact": "medium",
+     "value_note": "白名单扫清了技术门槛，种子资金从上一期提到的量级上调到官方现报的 55 万/30 万，改变的是开场当天的流动性承诺，还不是协议收入。若延期再次发生，或实际注入低于声明，则这条进展就要打折。",
+     "tickers": [
+      "ETH"
+     ],
+     "sources": [
+      {
+       "label": "★ @YieldFields_RH：12 月 2 日 14:00 UTC 开场，称 V4 hook 已获白名单，合作社种子 55 万美元、首日 30 万美元",
+       "url": "https://x.com/YieldFields_RH/status/2127512439902318964"
+      }
+     ],
+     "metrics": "官方约 63 赞/16 转",
+     "is_update": true
+    },
+    {
+     "title": "★ Aave 官方称 V4 存款超过 20 亿美元，创下新高",
+     "body": "Aave 官方在 12 月 1 日 05:21 HKT 发文称，Aave V4 存款已超过 20 亿美元，并写成新高。上一期报过以太坊 Core Hub 的 USDC 存款越过 1 亿美元，这一次是 V4 全线存款的新台阶。官方帖没有拆分链、市场或资产构成，也没有同时给出借款和收入。这是官方自己的存款口径，不是第三方 TVL 排名的新对账。",
+     "impact": "medium",
+     "value_note": "如果 20 亿美元主要是稳定币和蓝筹抵押的真实迁移，V4 就已经从试点变成有规模的新核心；但在激励和迁移未拆开之前，不应把它直接读成协议收入台阶。",
+     "tickers": [
+      "AAVE"
+     ],
+     "sources": [
+      {
+       "label": "★ @aave：Aave V4 存款超过 20 亿美元，称创下新高",
+       "url": "https://x.com/aave/status/2127513346056532442"
+      }
+     ],
+     "metrics": "官方约 49 赞/6 转",
+     "is_update": false
+    },
+    {
+     "title": "★ Ondo 回顾 11 月：称总 TVL 超过 40 亿美元，并按 RWA.xyz 口径排在第一",
+     "body": "Ondo 官方在 12 月 1 日 05:22 HKT 发 11 月月报，列出多项进展，其中新的总量口径是总 TVL 超过 40 亿美元，并称按 RWA.xyz 排名第一。其余条目大多是前几期已经报过的事，包括 IPO 当天代币化 Anthropic、加入新加坡 Guardian、为 USDY 引入持续定价和 Stellar 桥、以及上架四只富兰克林邓普顿 ETF。官方没有在这条帖里拆开 40 亿美元里有多少是新增净申购、多少是价格或存量再分类。",
+     "impact": "medium",
+     "value_note": "40 亿美元如果经得起 RWA.xyz 和独立仪表盘核对，说明 Ondo 在代币化资产里的份额又上了一个台阶；对协议价值的影响，仍要看这些 TVL 带来的费用，而不是榜首名次本身。",
+     "tickers": [
+      "ONDO"
+     ],
+     "sources": [
+      {
+       "label": "★ @Ondo：11 月总 TVL 超过 40 亿美元，称按 RWA.xyz 排在第一，并回顾已报过的多项集成",
+       "url": "https://x.com/Ondo/status/2127513558090952880"
+      }
+     ],
+     "metrics": "官方约 22 赞/1 转",
+     "is_update": false
+    },
+    {
+     "title": "★ OnRe 称其在 Kamino 上的市场仍是按抵押计最大的 RWA 借贷市场，ONyc 供给约 1.73 亿美元，五天增加约 1500 万美元",
+     "body": "OnRe 官方在 11 月 30 日 23:58 HKT 称，其在 Kamino 上的市场仍是按抵押规模计最大的 RWA 借贷市场，ONyc 供给 1.73 亿美元，仅五天就增加 1500 万美元，并称 ONyc 已占 Solana 上活跃于 DeFi 的 RWA 资本的三分之一以上。这是合作方自己的规模声明，Kamino 官方本期没有就这一数字单独发帖。增长很快，但没有同步给出借款利用率、坏账或保险条款的新数据。",
+     "impact": "medium",
+     "value_note": "若 1.73 亿美元和五天新增属实，ONyc 已经是 Solana 上不可忽视的 RWA 抵押品；风险在于这类收益若与链下保险或应收款挂钩，规模上去之后，抵押质量和赎回安排会变得更重要。",
+     "tickers": [
+      "SOL"
+     ],
+     "sources": [
+      {
+       "label": "★ @onrefinance：Kamino 上 ONyc 供给约 1.73 亿美元，五天增加约 1500 万美元，称占 Solana 活跃 RWA 资本三分之一以上",
+       "url": "https://x.com/onrefinance/status/2127432085396926567"
+      }
+     ],
+     "metrics": "官方约 105 赞/31 转",
+     "is_update": false
+    },
+    {
+     "title": "★ Pendle 上线 PendleLoop，可杠杆做多做空加密和股票，并循环放大包括 USDe、syrupUSDT 等非 PT 资产的收益；★ CoW Swap 宣布已在 Robinhood Chain 上线",
+     "body": "Pendle 官方在 11 月 30 日 15:57 HKT 宣布 PendleLoop，定位为一站式杠杆收益和交易工具：可用杠杆做多或做空加密和股票，也可循环放大包括非 PT 资产（如 USDe、syrupUSDT）在内的收益。官方另称，非 PT 仓位在年底前 0 手续费。这是新产品入口，不是回购或费用分成规则的变更。同一窗口，CoW Swap 官方宣布已在 Robinhood Chain 上线，并介绍求解器竞价执行。两者都是通道扩展，本期没有给出成交量或收入。",
+     "impact": "low",
+     "value_note": "杠杆循环会放大 Pendle 上的名义规模，也会放大清算和利率风险；Robinhood Chain 为 CoW Swap 增加了一个新的交易场景，但还看不到对协议收入的可测量贡献。",
+     "tickers": [
+      "PENDLE"
+     ],
+     "sources": [
+      {
+       "label": "★ @pendle_fi：宣布 PendleLoop，可杠杆交易并循环非 PT 收益，称非 PT 仓位年底前 0 手续费",
+       "url": "https://x.com/pendle_fi/status/2127310947996110922"
+      },
+      {
+       "label": "★ @CoWSwap：宣布 CoW Swap 已在 Robinhood Chain 上线",
+       "url": "https://x.com/CoWSwap/status/2127435718238900578"
+      }
+     ],
+     "metrics": "Pendle 约 90 赞/16 转；CoW Swap 约 60 赞/10 转",
+     "is_update": false
+    },
+    {
+     "title": "【第3天】The Defiant：World Liberty 在 Dolomite 上偿还近 1400 万枚 USD1 后，提款约 24 秒内抽走相当数额，可提取量仍不足 0.05 枚；本期未见官方说明",
+     "body": "The Defiant 在 12 月 1 日 00:43 HKT 先报道，Dolomite 上约 1.05 亿美元的 USD1 池周一仅剩约 386 枚可提取；即便最大借款和 World Liberty 的债务都用新的 USD1 还清，仍可能比前两大贷款人钱包的提款需求少约 1500 万美元。04:42 HKT 的更新称，World Liberty 已偿还近 1400 万枚 USD1，但提款在大约 24 秒内抽走了大致相当的数额；周一下午贷款人供给约 8710 万枚，可提取量不到 0.05 枚。本期检索未见 @worldlibertyfi 就这笔还款或池内流动性发帖。The Block 另转述 TD Cowen 的看法，认为民主党可能在 WLFI 周末跌幅超过 50% 后调查这个与特朗普家族相关的项目；这是投行预期，不是监管立案。上一期官方关于 USD1 储备 1:1 可兑的说明，并不能解释这条借贷池的可提取量为零。",
+     "impact": "high",
+     "value_note": "这不是储备证明被推翻，而是 USD1 在具体借贷池里出现了挤兑式的流动性枯竭：还款刚进池就被提走，说明退出需求仍大于新增供给。若这一数据属实，USD1 作为抵押和出借资产的可用性会继续打折，即使发行方仍坚持储备充足。因主要细节目前只来自 The Defiant，尚待官方或第二家机构复核。",
+     "tickers": [
+      "USD1",
+      "WLFI"
+     ],
+     "sources": [
+      {
+       "label": "@DefiantNews：约 1.05 亿美元 USD1 池周一仅剩约 386 枚可提取，称即便还清相关债务仍可能短缺约 1500 万美元",
+       "url": "https://x.com/DefiantNews/status/2127443287321747622"
+      },
+      {
+       "label": "@DefiantNews：World Liberty 偿还近 1400 万枚 USD1 后，提款约 24 秒内抽走相当数额，可提取量不足 0.05 枚",
+       "url": "https://x.com/DefiantNews/status/2127503433632780657"
+      },
+      {
+       "label": "@TheBlockCo：转述 TD Cowen，称民主党可能在 WLFI 大跌后调查该项目（投行预判，非立案）",
+       "url": "https://x.com/TheBlockCo/status/2127462541647294780"
+      }
+     ],
+     "metrics": "The Defiant 两条分别约 1 赞/1 转、7 赞；The Block 约 19 赞/3 转",
+     "is_update": true
+    },
+    {
+     "title": "The Defiant：Lido 相关基金会寻求 2027 年 3490 万美元基准预算，过半用于以太坊流动性质押以外的产品；本期未见 Lido 官方账号发帖，待 DAO 表决",
+     "body": "The Defiant 报道，Lido 背后的基金会寻求 2027 年 3490 万美元的基准预算，其中一半以上用于以太坊流动性质押之外的产品；借贷和一种生息稳定币将获得 1010 万美元。报道写明仍待 DAO 批准。本期窗口内检索 @LidoFinance 原帖，没有对应的预算说明。在官方提案和投票结果出来之前，这只是媒体转述的预算意向，不能当成已经通过的开支或产品路线。",
+     "impact": "medium",
+     "value_note": "如果预算最终通过，Lido 的资源会更明确地从单纯的 ETH 质押，转向借贷和稳定币等新业务，这会改变费用去向和治理焦点；但在 DAO 表决前，还不构成代币经济或国库的既成事实。单一媒体来源，数字未证实。",
+     "tickers": [
+      "LDO"
+     ],
+     "sources": [
+      {
+       "label": "@DefiantNews：称 Lido 相关基金会寻求 2027 年 3490 万美元基准预算，过半用于 ETH 质押以外产品，借贷和生息稳定币 1010 万美元，待 DAO 批准",
+       "url": "https://x.com/DefiantNews/status/2127476254421233858"
+      }
+     ],
+     "metrics": "The Defiant 约 7 赞/1 转",
+     "is_update": false
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "title": "Anthropic 首席执行官 Amodei 发布《We Must Pace the Frontier》第二部分：提出五项立法原则，并称已把下一模型的预训练至少推迟六周",
+     "body": "Dario Amodei 在 11 月 30 日 21:34 HKT 发文称，继《We Must Pace the Frontier》之后，他写了第二部分，列出五项人工智能立法原则，其中包括给递归自我改进设置速度上限，以确保人类仍留在开发循环中。他同时写明，Anthropic 已把下一个模型的预训练至少推迟六周，以改进该模型的安全和对齐。CoinDesk 转述称，训练从 11 月推迟到 1 月，Amodei 说这是主动决定，并非因为已经发生安全事件。The Rundown 还列举了长文中的其他细节，例如逾 100 名人员从提升 Claude 能力的团队转到安全和安保、修补了超过 1.8 万个安全漏洞、以及希望立法设置 60 至 90 天的等待期；这些条目来自媒体对文章的概括，未见 Anthropic 官方账号在本期逐条复核。@AnthropicAI 本期无原帖。",
+     "impact": "high",
+     "value_note": "把下一模型的预训练主动推迟至少六周，是可核对的进度变化，会直接影响上线时间和短线叙事；立法原则仍是倡议，不是已经生效的规则。若安全工作继续拖进度，对估值和产品节奏的影响会大于一篇立场文章本身。",
+     "tickers": [
+      "ANT"
+     ],
+     "sources": [
+      {
+       "label": "@DarioAmodei：发布第二部分，提出五项立法原则，包括递归自我改进的速度上限，并称预训练至少推迟六周",
+       "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+      },
+      {
+       "label": "@CoinDesk：转述训练从 11 月推迟到 1 月，称 Amodei 说这是主动决定、并非因已发生安全事件",
+       "url": "https://x.com/CoinDesk/status/2127500413150921016"
+      },
+      {
+       "label": "@TheRundownAI：概括长文中的人员调配、安全补丁和等待期等细节",
+       "url": "https://x.com/TheRundownAI/status/2127456567368814905"
+      }
+     ],
+     "metrics": "Amodei 原帖约 1.3 万赞/1721 转；CoinDesk 约 28 赞/5 转",
+     "is_update": false
+    },
+    {
+     "title": "OpenAI 与 Sam Altman 提出对超级智能相对人类的能力差距设限；Altman 称远超理解的系统也可能超出控制",
+     "body": "OpenAI 官方在 12 月 1 日 02:48 HKT 发文称，人必须保持对未来的控制，人工智能应扩展人的潜力而不是削弱人的能动性，并因此主张在继续建造更智能系统的同时，对超级智能设置限制；帖文称将提出两项原则，但正文在观察接口里没有完整展开。Sam Altman 随后的长帖写明：需要限制超级智能相对人类能有多聪明，这些限制可以随着安全措施把握的提高和人类能力的增长而上调；他写道，远超我们理解的系统也可能超出控制，近期的约束会落在可监测性和对齐上，但社会很快必须决定能接受人工智能比人聪明多少。Altman 还在 ChatGPT 上线四周年的帖子里说，对未来四年既兴奋也有更多保留，必须设置一些限制以确保人仍在控制之中。The Rundown 把官方立场概括为行业性上限，并以首席科学家 Jakub Pachocki 提出的困惑度作为“最接近模型智商”的尺度；这一读法来自媒体，不是官方帖里逐字写出的完整原则文本。",
+     "impact": "medium",
+     "value_note": "这是实验室把自己的扩张速度和治理立场写进公开原则，会进入监管和政治谈判，但还不是产品停训或收入变化。真正改变基本面的，要看这些限制会不会变成可执行的训练阈值。",
+     "tickers": [],
+     "sources": [
+      {
+       "label": "@OpenAI：称人必须保持对未来的控制，主张在继续建造更智能系统的同时限制超级智能，并称将提出两项原则",
+       "url": "https://x.com/OpenAI/status/2127474840118702200"
+      },
+      {
+       "label": "@sama：需要对超级智能相对人类的能力差距设限，限额可随安全把握提高而上调；称远超理解的系统也可能超出控制",
+       "url": "https://x.com/sama/status/2127475421830852976"
+      },
+      {
+       "label": "@sama：ChatGPT 上线四周年，称对未来四年有更多保留，必须设置限制以确保人仍在控制之中",
+       "url": "https://x.com/sama/status/2127481816756216165"
+      },
+      {
+       "label": "@TheRundownAI：将官方立场概括为行业性上限，并以困惑度作为能力尺度",
+       "url": "https://x.com/TheRundownAI/status/2127479402380345409"
+      }
+     ],
+     "metrics": "OpenAI 官方约 2554 赞/240 转；Altman 长帖约 6492 赞/603 转，四周年帖约 1.03 万赞/722 转",
+     "is_update": false
+    }
+   ]
+  }
+ ],
+ "watchlist_hits": [
+  {
+   "handle": "SkyEcosystem",
+   "text": "Galaxy 牵头收购约 32.3 亿枚 SKY、约 1.03 亿美元已交割并锁定至 2027-08-31；约 6940 万美元偿还 stUSDS 中 Calteram 借款",
+   "url": "https://x.com/SkyEcosystem/status/2127506779772727365"
+  },
+  {
+   "handle": "YieldFields_RH",
+   "text": "12 月 2 日 14:00 UTC 开场，称 Uniswap V4 hook 已获白名单，合作社种子 55 万美元、首日 30 万美元",
+   "url": "https://x.com/YieldFields_RH/status/2127512439902318964"
+  },
+  {
+   "handle": "aave",
+   "text": "官方称 Aave V4 存款超过 20 亿美元，创下新高",
+   "url": "https://x.com/aave/status/2127513346056532442"
+  },
+  {
+   "handle": "Ondo",
+   "text": "11 月总 TVL 超过 40 亿美元，称按 RWA.xyz 排在第一",
+   "url": "https://x.com/Ondo/status/2127513558090952880"
+  },
+  {
+   "handle": "onrefinance",
+   "text": "Kamino 上 ONyc 供给约 1.73 亿美元，五天增加约 1500 万美元",
+   "url": "https://x.com/onrefinance/status/2127432085396926567"
+  },
+  {
+   "handle": "pendle_fi",
+   "text": "上线 PendleLoop，可杠杆交易并循环非 PT 收益",
+   "url": "https://x.com/pendle_fi/status/2127310947996110922"
+  },
+  {
+   "handle": "CoWSwap",
+   "text": "宣布 CoW Swap 已在 Robinhood Chain 上线",
+   "url": "https://x.com/CoWSwap/status/2127435718238900578"
+  }
+ ],
+ "stats": {
+  "x_calls_used": 34,
+  "posts_scanned": 378,
+  "news_stories": 87
+ },
+ "_generated_at": "2026-12-01 05:42 HKT"
+}
